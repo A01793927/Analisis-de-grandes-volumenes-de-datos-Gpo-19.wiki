@@ -29,13 +29,9 @@
 | [HU012](HU012) | Realizar la limpieza de datos aplicando el paradigma MapReduce| Como estudiante quiero Realizar la limpieza de datos aplicando el paradigma MapReduce | Grupo 19  |
 | [HU013](HU013) | Agregar características a los datos| Como estudiante quiero agregar características a los datos | Grupo 19  |
  
-### Revisión
-| Criterio      | Comentario                                | Realizado por    |
-|---------------|-------------------------------------------|------------------|
-| Completo      | La historia no está completa porque (...) | Grupo 19 |
-| Consistente   | La historia es consistente porque (...)   | Grupo 19 |
-| Negociable    | La historia es imprescindible, se (...)   | Grupo 19 |
-| Valiosa       | La historia no es valiosa porque (...)    | Grupo 19 |
-| Estimable     | La historia se puede estimar porque (...) | Grupo 19 |
-| Pequeña       | La historia tiene un tamaño que (...)     | Grupo 19 |
-| Comprobable   | La historia no es comprobable (...)       | Grupo 19 |
+### EPICA 4: Modelado
+
+| Identificador  | Nombre               | Descripción     | Responsable      | 
+|----------------|----------------------|-----------------|------------------|
+| [HU015](HU015) | Desarrollo modelo economico basado en regresiones  | como estudiante quiero desarrollar un modelo de regresión lineal para determinar el crecimiento de sectores económicos de jalisco | Grupo 19 | 
+| [HU016](HU016) | Desarrollo modelo economico basado en arboles | como estudiante quiero desarrollar un modelo de árboles de clasificación para enriquecer el perfil económico de jalisco | Grupo 19  | 
