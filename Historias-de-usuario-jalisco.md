@@ -25,7 +25,10 @@
 | [HU008](HU008) | Exctracción del conjunto de datos de educacion| Como estudiante quiero extraer el conjunto de datos de educacion y cargarlo en HDFS | Grupo 19  | 
 | [HU009](HU009) | Exctracción del conjunto de datos de comercioemp| Como estudiante quiero extraer el conjunto de datos de comercioemp y cargarlo en HDFS | Grupo 19  |
 | [HU010](HU010) | Exctracción del conjunto de datos de ciencia| Como estudiante quiero extraer el conjunto de datos de ciencia y cargarlo en HDFS | Grupo 19  |
-
+| [HU011](HU011) | Generar los diccionarios de datos aplicando el paradigma MapReduce a través de Hortonworks.| Como estudiante quiero Generar los diccionarios de datos aplicando el paradigma MapReduce a través de Hortonworks.| Grupo 19  |
+| [HU012](HU012) | Realizar la limpieza de datos aplicando el paradigma MapReduce| Como estudiante quiero Realizar la limpieza de datos aplicando el paradigma MapReduce | Grupo 19  |
+| [HU013](HU013) | Agregar características a los datos| Como estudiante quiero agregar características a los datos | Grupo 19  |
+ 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
