@@ -1,34 +1,30 @@
 ### Historias de usuario jalisco
 
-## Listado de historias de usuario 
+## EPICA 1: Entendimiento del proyecto
 
 | Identificador  | Nombre               | Descripción     | Responsable      | 
 |----------------|----------------------|-----------------|------------------|
-| [HU000](HU000) | Ingresar al sistema  | Como administrador quiero ingresar al sistema con un usuario y contraseña para ingresar al panel de control principal | Grupo 19 | 
-| [HU001](HU001) | Recuperar contraseña | Como paciente me gustaría recuperar mi contraseña con el fin ingresar de nuevo al sistema cuando haya olvidado mi contraseña | Grupo 19  | 
+| [HU000](HU000) | Definición de la región a trabajar  | Como estudiante quiero escoger una región en especifica para trabajar en el proyecto | Grupo 19 | 
+| [HU001](HU001) | Entendimiento de la región | Como estudiante quiero generar una descripción textual de la región escogida | Grupo 19  | 
 
+### Historias de usuario detalladas
 
-### Revisión
-| Criterio      | Comentario                                        | Realizado por         |
-|---------------|---------------------------------------------------|-----------------------|
-| Forma         | La HU001 no tiene la forma adecuada porque (...)  | Grupo 19 |
-| Completo      | El listado no es completo porque (...)            | Grupo 19 |
-| Consistente   | El listado no es consistente porque (...)         | Grupo 19 |
-| Independiente | Las historias de usuario son independientes (...) | Grupo 19 |
-
-
-
-## Historia de usuario detallada
+| Identificador           | HU000                          | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Definición de la región a trabajar           | 
+| Descripción             | Como estudiante quiero escoger una región en especifica para trabajar en el proyecto. | 
+| Criterios de aceptación | La región escogida debe contar con fuentes de datos que permitan realizar el análisis socioeconomico. |
+| Mockups                 | | 
+| Autor                   | Grupo 19          | 
 
 | Identificador           | HU001                          | 
 |-------------------------|--------------------------------| 
-| Nombre                  | Recuperar contraseña           | 
-| Descripción             | Como paciente quiero recuperar mi contraseña con mi correo electrónico para ingresar de nuevo al sistema cuando haya olvidado mi contraseña. | 
-| Criterios de aceptación | Cuando se escribe un correo electrónico y se elige el botón aceptar, el sistema valida si el correo se encuentra registrado, y dado el caso, envía un mensaje al correo electrónico escrito con una nueva contraseña de ingreso y muestra por pantalla un mensaje de envío de correo exitoso.  | 
-|                         | Cuando se escribe un correo electrónico y se elige el botón aceptar, el sistema valida si el correo se encuentra registrado, y si no lo está, muestra por pantalla  un mensaje de envío de correo exitoso. |
-|                         | Cuando no se escribe un correo electrónico y se elige el botón aceptar, el sistema muestra un mensaje de error que indica que el campo de correo electrónico está vacío. |
-| Mockups                 | [Recuperar contraseña](https://github.com/TiCSw/docs/images/ recuperarContraseña.png "Recuperar contraseña") | 
+| Nombre                  | Entendimiento de la región           | 
+| Descripción             | Como estudiante quiero generar una descripción textual de la región escogida. | 
+| Criterios de aceptación | La región escogida debe contar con fuentes de datos que permitan realizar el análisis socioeconomico. |
+| Mockups                 | | 
 | Autor                   | Grupo 19          | 
+
 
 
 
