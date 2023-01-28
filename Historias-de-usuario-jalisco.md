@@ -28,7 +28,7 @@
 | [HU011](HU011) | Generar los diccionarios de datos aplicando el paradigma MapReduce a través de Hortonworks.| Como estudiante quiero Generar los diccionarios de datos aplicando el paradigma MapReduce a través de Hortonworks.| Grupo 19  |
 | [HU012](HU012) | Realizar la limpieza de datos aplicando el paradigma MapReduce| Como estudiante quiero Realizar la limpieza de datos aplicando el paradigma MapReduce | Grupo 19  |
 | [HU013](HU013) | Agregar características a los datos| Como estudiante quiero agregar características a los datos | Grupo 19  |
- 
+| [HU014](HU014) | Almacenar la información en bases de datos NoSql| Como estudiante quiero agregar información en bases de datos NoSql mediante las herramientas Cassandra y MongoDB | Grupo 19  |
 ### EPICA 4: Modelado
 
 | Identificador  | Nombre               | Descripción     | Responsable      | 
