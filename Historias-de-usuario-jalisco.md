@@ -15,6 +15,16 @@
 | [HU003](HU003) | Exploración del conjunto de datos inicial | Como estudiante quiero explorar el conjunto de datos inicial entendiendo cada una de sus columnas | Grupo 19  | 
 | [HU004](HU004) | Exploración de conjuntos de datos adicionales| Como estudiante quiero explorar conjuntos de datos adicionales que puedan ligarse al conjunto de datos inicial | Grupo 19  | 
 
+## EPICA 3: Procesamiento de datos
+
+| Identificador  | Nombre               | Descripción     | Responsable      | 
+|----------------|----------------------|-----------------|------------------|
+| [HU002](HU005) | Extracción del conjunto de datos inicial  | Como estudiante quiero extraer el conjunto de datos inicial y cargarlo en HDFS | Grupo 19 | 
+| [HU003](HU006) | Exctracción del conjunto de datos de empleo | Como estudiante quiero extraer el conjunto de datos de empleo y cargarlo en HDFS | Grupo 19  | 
+| [HU004](HU007) | Exctracción del conjunto de datos de vivienda| Como estudiante quiero extraer el conjunto de datos de vivienda y cargarlo en HDFS | Grupo 19  |
+| [HU003](HU008) | Exctracción del conjunto de datos de educacion| Como estudiante quiero extraer el conjunto de datos de educacion y cargarlo en HDFS | Grupo 19  | 
+| [HU004](HU009) | Exctracción del conjunto de datos de comercioemp| Como estudiante quiero extraer el conjunto de datos de comercioemp y cargarlo en HDFS | Grupo 19  |
+| [HU004](HU010) | Exctracción del conjunto de datos de ciencia| Como estudiante quiero extraer el conjunto de datos de ciencia y cargarlo en HDFS | Grupo 19  |
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
