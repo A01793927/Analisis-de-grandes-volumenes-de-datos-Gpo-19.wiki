@@ -1,4 +1,4 @@
-[Análisis de grandes volúmenes de datos (Gpo 10)]
+[Análisis de grandes volúmenes de datos (Gpo 19)]
 
 INTEGRANTES
 * Diego Alberto Olarte Mira - A01794028
